@@ -1,0 +1,2558 @@
+{
+    "160473612": {
+        "image_id": "160473612",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\160473612.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "202360793": {
+        "image_id": "202360793",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\202360793.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "181633911": {
+        "image_id": "181633911",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\181633911.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "193483849": {
+        "image_id": "193483849",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193483849.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "152703171": {
+        "image_id": "152703171",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\152703171.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "131147214": {
+        "image_id": "131147214",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\131147214.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "162611155": {
+        "image_id": "162611155",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\162611155.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "106715370": {
+        "image_id": "106715370",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\106715370.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "123386397": {
+        "image_id": "123386397",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\123386397.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "199848419": {
+        "image_id": "199848419",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\199848419.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "140069072": {
+        "image_id": "140069072",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\140069072.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "167719791": {
+        "image_id": "167719791",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\167719791.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "101254211": {
+        "image_id": "101254211",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\101254211.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "199173709": {
+        "image_id": "199173709",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\199173709.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "126211945": {
+        "image_id": "126211945",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\126211945.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "83511096": {
+        "image_id": "83511096",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\83511096.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "120653022": {
+        "image_id": "120653022",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\120653022.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "195702533": {
+        "image_id": "195702533",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195702533.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "109490714": {
+        "image_id": "109490714",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\109490714.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "167971250": {
+        "image_id": "167971250",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\167971250.jpg",
+        "semantic_category": "shoes",
+        "gender": "male"
+    },
+    "144784799": {
+        "image_id": "144784799",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144784799.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "182580753": {
+        "image_id": "182580753",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\182580753.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "115648119": {
+        "image_id": "115648119",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\115648119.jpg",
+        "semantic_category": "bags",
+        "gender": "male"
+    },
+    "177403910": {
+        "image_id": "177403910",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\177403910.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "151657250": {
+        "image_id": "151657250",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\151657250.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "167102978": {
+        "image_id": "167102978",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\167102978.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "162899957": {
+        "image_id": "162899957",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\162899957.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "162044461": {
+        "image_id": "162044461",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\162044461.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "180947317": {
+        "image_id": "180947317",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\180947317.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "172875842": {
+        "image_id": "172875842",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\172875842.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "120653276": {
+        "image_id": "120653276",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\120653276.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "104904196": {
+        "image_id": "104904196",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\104904196.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "181667301": {
+        "image_id": "181667301",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\181667301.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "136193149": {
+        "image_id": "136193149",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\136193149.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "183016567": {
+        "image_id": "183016567",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\183016567.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "112699775": {
+        "image_id": "112699775",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\112699775.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "212610753": {
+        "image_id": "212610753",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\212610753.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "146691885": {
+        "image_id": "146691885",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146691885.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "204524597": {
+        "image_id": "204524597",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204524597.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "11003755": {
+        "image_id": "11003755",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\11003755.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "196073344": {
+        "image_id": "196073344",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\196073344.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "190533354": {
+        "image_id": "190533354",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\190533354.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "95663760": {
+        "image_id": "95663760",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\95663760.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "181872507": {
+        "image_id": "181872507",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\181872507.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "115197282": {
+        "image_id": "115197282",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\115197282.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "211744520": {
+        "image_id": "211744520",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211744520.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "209252089": {
+        "image_id": "209252089",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\209252089.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "181940873": {
+        "image_id": "181940873",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\181940873.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "180605705": {
+        "image_id": "180605705",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\180605705.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "98997137": {
+        "image_id": "98997137",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\98997137.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "145465377": {
+        "image_id": "145465377",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\145465377.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "105408046": {
+        "image_id": "105408046",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\105408046.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "108690514": {
+        "image_id": "108690514",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\108690514.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "129592560": {
+        "image_id": "129592560",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\129592560.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "104712379": {
+        "image_id": "104712379",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\104712379.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "65271951": {
+        "image_id": "65271951",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\65271951.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "191984062": {
+        "image_id": "191984062",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\191984062.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "154221915": {
+        "image_id": "154221915",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\154221915.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "49885645": {
+        "image_id": "49885645",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\49885645.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "210083457": {
+        "image_id": "210083457",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\210083457.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "183948981": {
+        "image_id": "183948981",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\183948981.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "88413051": {
+        "image_id": "88413051",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\88413051.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "159166218": {
+        "image_id": "159166218",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\159166218.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "215452457": {
+        "image_id": "215452457",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\215452457.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "124586141": {
+        "image_id": "124586141",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\124586141.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "146233208": {
+        "image_id": "146233208",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146233208.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "126834392": {
+        "image_id": "126834392",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\126834392.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "138157959": {
+        "image_id": "138157959",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\138157959.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "164983681": {
+        "image_id": "164983681",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\164983681.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "181155028": {
+        "image_id": "181155028",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\181155028.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "107394500": {
+        "image_id": "107394500",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\107394500.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "188026991": {
+        "image_id": "188026991",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\188026991.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "146802895": {
+        "image_id": "146802895",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146802895.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "206245651": {
+        "image_id": "206245651",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206245651.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "99301850": {
+        "image_id": "99301850",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\99301850.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "169541334": {
+        "image_id": "169541334",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\169541334.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "54601949": {
+        "image_id": "54601949",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\54601949.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "159084815": {
+        "image_id": "159084815",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\159084815.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "178369937": {
+        "image_id": "178369937",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\178369937.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "192903710": {
+        "image_id": "192903710",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\192903710.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "112726906": {
+        "image_id": "112726906",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\112726906.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "149910723": {
+        "image_id": "149910723",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\149910723.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "212620529": {
+        "image_id": "212620529",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\212620529.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "154210574": {
+        "image_id": "154210574",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\154210574.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "185171134": {
+        "image_id": "185171134",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\185171134.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "197347331": {
+        "image_id": "197347331",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\197347331.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "194648468": {
+        "image_id": "194648468",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194648468.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "200038969": {
+        "image_id": "200038969",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\200038969.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "134704492": {
+        "image_id": "134704492",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\134704492.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "106146754": {
+        "image_id": "106146754",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\106146754.jpg",
+        "semantic_category": "shoes",
+        "gender": "male"
+    },
+    "159596924": {
+        "image_id": "159596924",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\159596924.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "144340613": {
+        "image_id": "144340613",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144340613.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "114616437": {
+        "image_id": "114616437",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\114616437.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "149619280": {
+        "image_id": "149619280",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\149619280.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "187020090": {
+        "image_id": "187020090",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\187020090.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "148894778": {
+        "image_id": "148894778",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\148894778.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "144898923": {
+        "image_id": "144898923",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144898923.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "149978614": {
+        "image_id": "149978614",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\149978614.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "167666453": {
+        "image_id": "167666453",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\167666453.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "140479126": {
+        "image_id": "140479126",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\140479126.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "128223183": {
+        "image_id": "128223183",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\128223183.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "189863929": {
+        "image_id": "189863929",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\189863929.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "93410583": {
+        "image_id": "93410583",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\93410583.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "126755978": {
+        "image_id": "126755978",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\126755978.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "172849726": {
+        "image_id": "172849726",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\172849726.jpg",
+        "semantic_category": "shoes",
+        "gender": "male"
+    },
+    "198091480": {
+        "image_id": "198091480",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\198091480.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "199392764": {
+        "image_id": "199392764",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\199392764.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "167703291": {
+        "image_id": "167703291",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\167703291.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "190261458": {
+        "image_id": "190261458",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\190261458.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "42768963": {
+        "image_id": "42768963",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\42768963.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "153113505": {
+        "image_id": "153113505",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\153113505.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "183726639": {
+        "image_id": "183726639",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\183726639.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "58062978": {
+        "image_id": "58062978",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\58062978.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "121598936": {
+        "image_id": "121598936",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\121598936.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "192415899": {
+        "image_id": "192415899",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\192415899.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "206098953": {
+        "image_id": "206098953",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206098953.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "205358987": {
+        "image_id": "205358987",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\205358987.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "99561537": {
+        "image_id": "99561537",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\99561537.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "191663679": {
+        "image_id": "191663679",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\191663679.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "196910152": {
+        "image_id": "196910152",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\196910152.jpg",
+        "semantic_category": "shoes",
+        "gender": "male"
+    },
+    "144369854": {
+        "image_id": "144369854",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144369854.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "166569512": {
+        "image_id": "166569512",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\166569512.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "193356259": {
+        "image_id": "193356259",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193356259.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "190749950": {
+        "image_id": "190749950",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\190749950.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "74376472": {
+        "image_id": "74376472",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\74376472.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "104642355": {
+        "image_id": "104642355",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\104642355.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "171408490": {
+        "image_id": "171408490",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\171408490.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "184194929": {
+        "image_id": "184194929",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\184194929.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "180388901": {
+        "image_id": "180388901",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\180388901.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "193775900": {
+        "image_id": "193775900",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193775900.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "211034941": {
+        "image_id": "211034941",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211034941.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "74795250": {
+        "image_id": "74795250",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\74795250.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "58890368": {
+        "image_id": "58890368",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\58890368.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "126426655": {
+        "image_id": "126426655",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\126426655.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "152449355": {
+        "image_id": "152449355",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\152449355.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "144912821": {
+        "image_id": "144912821",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144912821.jpg",
+        "semantic_category": "shoes",
+        "gender": "male"
+    },
+    "143749119": {
+        "image_id": "143749119",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\143749119.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "166404370": {
+        "image_id": "166404370",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\166404370.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "174144076": {
+        "image_id": "174144076",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\174144076.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "156877999": {
+        "image_id": "156877999",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\156877999.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "180737346": {
+        "image_id": "180737346",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\180737346.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "191900716": {
+        "image_id": "191900716",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\191900716.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "214054189": {
+        "image_id": "214054189",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\214054189.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "188563020": {
+        "image_id": "188563020",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\188563020.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "68103483": {
+        "image_id": "68103483",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\68103483.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "210536247": {
+        "image_id": "210536247",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\210536247.jpg",
+        "semantic_category": "bags",
+        "gender": "male"
+    },
+    "153365248": {
+        "image_id": "153365248",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\153365248.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "56347330": {
+        "image_id": "56347330",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\56347330.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "185416686": {
+        "image_id": "185416686",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\185416686.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "208615158": {
+        "image_id": "208615158",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\208615158.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "204854691": {
+        "image_id": "204854691",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204854691.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "210372276": {
+        "image_id": "210372276",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\210372276.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "195499747": {
+        "image_id": "195499747",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195499747.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "93670697": {
+        "image_id": "93670697",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\93670697.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "144351239": {
+        "image_id": "144351239",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144351239.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "141903600": {
+        "image_id": "141903600",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\141903600.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "150936015": {
+        "image_id": "150936015",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\150936015.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "108011033": {
+        "image_id": "108011033",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\108011033.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "156871703": {
+        "image_id": "156871703",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\156871703.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "84241853": {
+        "image_id": "84241853",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\84241853.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "45906224": {
+        "image_id": "45906224",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\45906224.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "145241006": {
+        "image_id": "145241006",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\145241006.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "173809096": {
+        "image_id": "173809096",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\173809096.jpg",
+        "semantic_category": "sunglasses",
+        "gender": "male"
+    },
+    "198437246": {
+        "image_id": "198437246",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\198437246.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "80710937": {
+        "image_id": "80710937",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\80710937.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "61436018": {
+        "image_id": "61436018",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\61436018.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "210199138": {
+        "image_id": "210199138",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\210199138.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "102542735": {
+        "image_id": "102542735",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\102542735.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "113500158": {
+        "image_id": "113500158",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\113500158.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "140959934": {
+        "image_id": "140959934",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\140959934.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "179117815": {
+        "image_id": "179117815",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\179117815.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "146339222": {
+        "image_id": "146339222",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146339222.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "126843689": {
+        "image_id": "126843689",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\126843689.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "158720284": {
+        "image_id": "158720284",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\158720284.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "193832204": {
+        "image_id": "193832204",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193832204.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "204273474": {
+        "image_id": "204273474",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204273474.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "128379784": {
+        "image_id": "128379784",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\128379784.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "163999544": {
+        "image_id": "163999544",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\163999544.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "190177749": {
+        "image_id": "190177749",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\190177749.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "116427156": {
+        "image_id": "116427156",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\116427156.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "151611008": {
+        "image_id": "151611008",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\151611008.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "117930218": {
+        "image_id": "117930218",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\117930218.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "189087614": {
+        "image_id": "189087614",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\189087614.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "100264769": {
+        "image_id": "100264769",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\100264769.jpg",
+        "semantic_category": "outerwear",
+        "gender": "male"
+    },
+    "185754672": {
+        "image_id": "185754672",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\185754672.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "147318279": {
+        "image_id": "147318279",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\147318279.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "110886119": {
+        "image_id": "110886119",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\110886119.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "188035521": {
+        "image_id": "188035521",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\188035521.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "174878410": {
+        "image_id": "174878410",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\174878410.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "194184598": {
+        "image_id": "194184598",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194184598.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "195138432": {
+        "image_id": "195138432",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195138432.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "182378206": {
+        "image_id": "182378206",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\182378206.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "128430372": {
+        "image_id": "128430372",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\128430372.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "127547966": {
+        "image_id": "127547966",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\127547966.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "119123685": {
+        "image_id": "119123685",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\119123685.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "121215628": {
+        "image_id": "121215628",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\121215628.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "213689489": {
+        "image_id": "213689489",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\213689489.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "160667682": {
+        "image_id": "160667682",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\160667682.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "75938773": {
+        "image_id": "75938773",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\75938773.jpg",
+        "semantic_category": "shoes",
+        "gender": "male"
+    },
+    "92670897": {
+        "image_id": "92670897",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\92670897.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "145310911": {
+        "image_id": "145310911",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\145310911.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "103482989": {
+        "image_id": "103482989",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\103482989.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "145471453": {
+        "image_id": "145471453",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\145471453.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "72761710": {
+        "image_id": "72761710",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\72761710.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "179003195": {
+        "image_id": "179003195",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\179003195.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "213659438": {
+        "image_id": "213659438",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\213659438.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "156422633": {
+        "image_id": "156422633",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\156422633.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "146607534": {
+        "image_id": "146607534",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146607534.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "66157922": {
+        "image_id": "66157922",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\66157922.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "138144159": {
+        "image_id": "138144159",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\138144159.jpg",
+        "semantic_category": "bottoms",
+        "gender": "male"
+    },
+    "95798658": {
+        "image_id": "95798658",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\95798658.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "153951747": {
+        "image_id": "153951747",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\153951747.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "206339838": {
+        "image_id": "206339838",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206339838.jpg",
+        "semantic_category": "tops",
+        "gender": "male"
+    },
+    "151328954": {
+        "image_id": "151328954",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\151328954.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "214878940": {
+        "image_id": "214878940",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\214878940.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "51740001": {
+        "image_id": "51740001",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\51740001.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "192905043": {
+        "image_id": "192905043",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\192905043.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "207327276": {
+        "image_id": "207327276",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\207327276.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "98253507": {
+        "image_id": "98253507",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\98253507.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "186983165": {
+        "image_id": "186983165",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\186983165.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "204284563": {
+        "image_id": "204284563",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204284563.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "93241359": {
+        "image_id": "93241359",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\93241359.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "78072453": {
+        "image_id": "78072453",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\78072453.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "183222862": {
+        "image_id": "183222862",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\183222862.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "77503011": {
+        "image_id": "77503011",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\77503011.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "173923051": {
+        "image_id": "173923051",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\173923051.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "154707494": {
+        "image_id": "154707494",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\154707494.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "192921401": {
+        "image_id": "192921401",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\192921401.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "206300330": {
+        "image_id": "206300330",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206300330.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "196095054": {
+        "image_id": "196095054",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\196095054.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "157001268": {
+        "image_id": "157001268",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\157001268.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "144888062": {
+        "image_id": "144888062",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\144888062.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "149199016": {
+        "image_id": "149199016",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\149199016.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "174789117": {
+        "image_id": "174789117",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\174789117.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "201588677": {
+        "image_id": "201588677",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\201588677.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "146638966": {
+        "image_id": "146638966",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146638966.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "143936041": {
+        "image_id": "143936041",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\143936041.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "211906866": {
+        "image_id": "211906866",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211906866.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "205281076": {
+        "image_id": "205281076",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\205281076.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "134493425": {
+        "image_id": "134493425",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\134493425.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "81204428": {
+        "image_id": "81204428",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\81204428.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "138288325": {
+        "image_id": "138288325",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\138288325.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "164362983": {
+        "image_id": "164362983",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\164362983.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "187077933": {
+        "image_id": "187077933",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\187077933.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "203555082": {
+        "image_id": "203555082",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\203555082.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "177156833": {
+        "image_id": "177156833",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\177156833.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "113667141": {
+        "image_id": "113667141",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\113667141.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "197256798": {
+        "image_id": "197256798",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\197256798.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "187969022": {
+        "image_id": "187969022",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\187969022.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "125713763": {
+        "image_id": "125713763",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\125713763.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "204448074": {
+        "image_id": "204448074",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204448074.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "184323733": {
+        "image_id": "184323733",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\184323733.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "180556018": {
+        "image_id": "180556018",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\180556018.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "211941616": {
+        "image_id": "211941616",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211941616.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "60069823": {
+        "image_id": "60069823",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\60069823.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "182011011": {
+        "image_id": "182011011",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\182011011.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "194373645": {
+        "image_id": "194373645",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194373645.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "211764125": {
+        "image_id": "211764125",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211764125.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "146566451": {
+        "image_id": "146566451",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146566451.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "201561414": {
+        "image_id": "201561414",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\201561414.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "123673086": {
+        "image_id": "123673086",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\123673086.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "92119512": {
+        "image_id": "92119512",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\92119512.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "190785117": {
+        "image_id": "190785117",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\190785117.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "208287017": {
+        "image_id": "208287017",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\208287017.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "149623475": {
+        "image_id": "149623475",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\149623475.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "124133138": {
+        "image_id": "124133138",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\124133138.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "141696303": {
+        "image_id": "141696303",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\141696303.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "161179778": {
+        "image_id": "161179778",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\161179778.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "146151203": {
+        "image_id": "146151203",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146151203.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "203202390": {
+        "image_id": "203202390",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\203202390.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "152155954": {
+        "image_id": "152155954",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\152155954.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "203429300": {
+        "image_id": "203429300",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\203429300.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "195780110": {
+        "image_id": "195780110",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195780110.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "152215249": {
+        "image_id": "152215249",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\152215249.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "173852041": {
+        "image_id": "173852041",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\173852041.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "158752651": {
+        "image_id": "158752651",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\158752651.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "27659231": {
+        "image_id": "27659231",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\27659231.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "195404193": {
+        "image_id": "195404193",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195404193.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "140107824": {
+        "image_id": "140107824",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\140107824.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "155775312": {
+        "image_id": "155775312",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\155775312.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "208731646": {
+        "image_id": "208731646",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\208731646.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "190818307": {
+        "image_id": "190818307",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\190818307.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "175017435": {
+        "image_id": "175017435",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\175017435.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "172989745": {
+        "image_id": "172989745",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\172989745.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "208643895": {
+        "image_id": "208643895",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\208643895.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "209942923": {
+        "image_id": "209942923",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\209942923.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "188476202": {
+        "image_id": "188476202",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\188476202.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "166745602": {
+        "image_id": "166745602",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\166745602.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "141946499": {
+        "image_id": "141946499",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\141946499.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "168341306": {
+        "image_id": "168341306",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\168341306.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "132762237": {
+        "image_id": "132762237",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\132762237.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "189008099": {
+        "image_id": "189008099",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\189008099.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "201718751": {
+        "image_id": "201718751",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\201718751.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "203886431": {
+        "image_id": "203886431",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\203886431.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "156144533": {
+        "image_id": "156144533",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\156144533.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "169212709": {
+        "image_id": "169212709",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\169212709.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "162158404": {
+        "image_id": "162158404",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\162158404.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "186047889": {
+        "image_id": "186047889",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\186047889.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "146271016": {
+        "image_id": "146271016",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146271016.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "178918589": {
+        "image_id": "178918589",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\178918589.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "147767842": {
+        "image_id": "147767842",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\147767842.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "193021648": {
+        "image_id": "193021648",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193021648.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "77125250": {
+        "image_id": "77125250",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\77125250.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "213364018": {
+        "image_id": "213364018",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\213364018.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "168359610": {
+        "image_id": "168359610",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\168359610.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "56220027": {
+        "image_id": "56220027",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\56220027.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "212721691": {
+        "image_id": "212721691",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\212721691.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "176104552": {
+        "image_id": "176104552",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\176104552.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "166567938": {
+        "image_id": "166567938",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\166567938.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "177137848": {
+        "image_id": "177137848",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\177137848.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "134741703": {
+        "image_id": "134741703",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\134741703.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "163583052": {
+        "image_id": "163583052",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\163583052.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "201596464": {
+        "image_id": "201596464",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\201596464.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "113337982": {
+        "image_id": "113337982",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\113337982.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "153061485": {
+        "image_id": "153061485",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\153061485.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "73038140": {
+        "image_id": "73038140",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\73038140.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "94882346": {
+        "image_id": "94882346",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\94882346.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "119519996": {
+        "image_id": "119519996",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\119519996.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "146737094": {
+        "image_id": "146737094",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146737094.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "192361371": {
+        "image_id": "192361371",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\192361371.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "155585946": {
+        "image_id": "155585946",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\155585946.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "87448190": {
+        "image_id": "87448190",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\87448190.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "211694088": {
+        "image_id": "211694088",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211694088.jpg",
+        "semantic_category": "tops",
+        "gender": "female"
+    },
+    "142483691": {
+        "image_id": "142483691",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\142483691.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "208607631": {
+        "image_id": "208607631",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\208607631.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "115613795": {
+        "image_id": "115613795",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\115613795.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "106639620": {
+        "image_id": "106639620",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\106639620.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "160147412": {
+        "image_id": "160147412",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\160147412.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "105916682": {
+        "image_id": "105916682",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\105916682.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "75790176": {
+        "image_id": "75790176",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\75790176.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "202287108": {
+        "image_id": "202287108",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\202287108.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "184121261": {
+        "image_id": "184121261",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\184121261.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "167381641": {
+        "image_id": "167381641",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\167381641.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "198860256": {
+        "image_id": "198860256",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\198860256.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "182757707": {
+        "image_id": "182757707",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\182757707.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "95609113": {
+        "image_id": "95609113",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\95609113.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "143777220": {
+        "image_id": "143777220",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\143777220.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "206527566": {
+        "image_id": "206527566",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206527566.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "212874783": {
+        "image_id": "212874783",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\212874783.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "143777787": {
+        "image_id": "143777787",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\143777787.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "195080441": {
+        "image_id": "195080441",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195080441.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "184384009": {
+        "image_id": "184384009",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\184384009.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "150967968": {
+        "image_id": "150967968",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\150967968.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "204645138": {
+        "image_id": "204645138",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204645138.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "179006617": {
+        "image_id": "179006617",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\179006617.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "169352752": {
+        "image_id": "169352752",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\169352752.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "207101426": {
+        "image_id": "207101426",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\207101426.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "146258156": {
+        "image_id": "146258156",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146258156.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "193427923": {
+        "image_id": "193427923",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193427923.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "203999707": {
+        "image_id": "203999707",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\203999707.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "97905799": {
+        "image_id": "97905799",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\97905799.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "201071217": {
+        "image_id": "201071217",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\201071217.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "182316813": {
+        "image_id": "182316813",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\182316813.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "192667638": {
+        "image_id": "192667638",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\192667638.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "178545066": {
+        "image_id": "178545066",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\178545066.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "27329475": {
+        "image_id": "27329475",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\27329475.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "181332682": {
+        "image_id": "181332682",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\181332682.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "193975784": {
+        "image_id": "193975784",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193975784.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "27567398": {
+        "image_id": "27567398",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\27567398.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "86232158": {
+        "image_id": "86232158",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\86232158.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "178843329": {
+        "image_id": "178843329",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\178843329.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "149773294": {
+        "image_id": "149773294",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\149773294.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "210090326": {
+        "image_id": "210090326",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\210090326.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "114280408": {
+        "image_id": "114280408",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\114280408.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "207037321": {
+        "image_id": "207037321",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\207037321.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "141434965": {
+        "image_id": "141434965",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\141434965.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "159164156": {
+        "image_id": "159164156",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\159164156.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "191014120": {
+        "image_id": "191014120",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\191014120.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "139650965": {
+        "image_id": "139650965",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\139650965.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "116552842": {
+        "image_id": "116552842",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\116552842.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "215319729": {
+        "image_id": "215319729",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\215319729.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "177732488": {
+        "image_id": "177732488",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\177732488.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "82113248": {
+        "image_id": "82113248",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\82113248.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "194289463": {
+        "image_id": "194289463",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194289463.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "191630950": {
+        "image_id": "191630950",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\191630950.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "120134428": {
+        "image_id": "120134428",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\120134428.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "177553477": {
+        "image_id": "177553477",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\177553477.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "212428804": {
+        "image_id": "212428804",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\212428804.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "64895174": {
+        "image_id": "64895174",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\64895174.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "300412": {
+        "image_id": "300412",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\300412.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "92668539": {
+        "image_id": "92668539",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\92668539.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "128963375": {
+        "image_id": "128963375",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\128963375.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "211022557": {
+        "image_id": "211022557",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\211022557.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "141816468": {
+        "image_id": "141816468",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\141816468.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "182714102": {
+        "image_id": "182714102",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\182714102.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "195192739": {
+        "image_id": "195192739",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\195192739.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "154232085": {
+        "image_id": "154232085",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\154232085.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "166184678": {
+        "image_id": "166184678",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\166184678.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "161473744": {
+        "image_id": "161473744",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\161473744.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "103495979": {
+        "image_id": "103495979",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\103495979.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "166662267": {
+        "image_id": "166662267",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\166662267.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "153639824": {
+        "image_id": "153639824",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\153639824.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "164268395": {
+        "image_id": "164268395",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\164268395.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "105723442": {
+        "image_id": "105723442",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\105723442.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "24583877": {
+        "image_id": "24583877",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\24583877.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "206845388": {
+        "image_id": "206845388",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206845388.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "210380757": {
+        "image_id": "210380757",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\210380757.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "129369861": {
+        "image_id": "129369861",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\129369861.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "146185358": {
+        "image_id": "146185358",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\146185358.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "151579382": {
+        "image_id": "151579382",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\151579382.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "155268984": {
+        "image_id": "155268984",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\155268984.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "143927964": {
+        "image_id": "143927964",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\143927964.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "204244859": {
+        "image_id": "204244859",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\204244859.jpg",
+        "semantic_category": "bottoms",
+        "gender": "female"
+    },
+    "184073366": {
+        "image_id": "184073366",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\184073366.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "196219068": {
+        "image_id": "196219068",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\196219068.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "128297141": {
+        "image_id": "128297141",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\128297141.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "179889315": {
+        "image_id": "179889315",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\179889315.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "172687536": {
+        "image_id": "172687536",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\172687536.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "74584613": {
+        "image_id": "74584613",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\74584613.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "118646094": {
+        "image_id": "118646094",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\118646094.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "194635864": {
+        "image_id": "194635864",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194635864.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "194352972": {
+        "image_id": "194352972",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194352972.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "185309811": {
+        "image_id": "185309811",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\185309811.jpg",
+        "semantic_category": "outerwear",
+        "gender": "female"
+    },
+    "161743527": {
+        "image_id": "161743527",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\161743527.jpg",
+        "semantic_category": "shoes",
+        "gender": "female"
+    },
+    "155432923": {
+        "image_id": "155432923",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\155432923.jpg",
+        "semantic_category": "shoes",
+        "gender": "female"
+    },
+    "186032493": {
+        "image_id": "186032493",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\186032493.jpg",
+        "semantic_category": "shoes",
+        "gender": "female"
+    },
+    "159441155": {
+        "image_id": "159441155",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\159441155.jpg",
+        "semantic_category": "shoes",
+        "gender": "female"
+    },
+    "193399751": {
+        "image_id": "193399751",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\193399751.jpg",
+        "semantic_category": "shoes",
+        "gender": "female"
+    },
+    "93090368": {
+        "image_id": "93090368",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\93090368.jpg",
+        "semantic_category": "bags",
+        "gender": "female"
+    },
+    "142697931": {
+        "image_id": "142697931",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\142697931.jpg",
+        "semantic_category": "bags",
+        "gender": "female"
+    },
+    "202231647": {
+        "image_id": "202231647",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\202231647.jpg",
+        "semantic_category": "bags",
+        "gender": "female"
+    },
+    "206023018": {
+        "image_id": "206023018",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\206023018.jpg",
+        "semantic_category": "bags",
+        "gender": "female"
+    },
+    "201270419": {
+        "image_id": "201270419",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\201270419.jpg",
+        "semantic_category": "bags",
+        "gender": "female"
+    },
+    "194345734": {
+        "image_id": "194345734",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\194345734.jpg",
+        "semantic_category": "all-body",
+        "gender": "female"
+    },
+    "142655551": {
+        "image_id": "142655551",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\142655551.jpg",
+        "semantic_category": "all-body",
+        "gender": "female"
+    },
+    "203951906": {
+        "image_id": "203951906",
+        "path": "C:\\Users\\vrit_\\FYP\\polyvore_outfits\\images\\203951906.jpg",
+        "semantic_category": "all-body",
+        "gender": "female"
+    }
+}
